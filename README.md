@@ -50,16 +50,26 @@ py main.py -i data/schedule.json -d 2026-12-08
 ```text
 schedule-cli/
 ├── main.py                  # CLI-точка входа
+├── .gitignore
+├── LICENSE
+├── README.md
+├── REPORT.md
 ├── requirements.txt         # Зависимости для тестирования
 ├── data/
 │   └── schedule.json        # Пример входных данных расписания
 ├── src/schedulecli/
 │   ├── logger.py            # Настройка логирования (консоль + файл)
+│   ├── __init__.py 
 │   ├── decorators/tools.py  # Декораторы @log_calls, @count_calls, @measure_time
 │   ├── factories/filters.py # Фабрики фильтров-замыканий
 │   ├── analyzers/schedule.py# Класс Schedule, поиск пересечений, расчёт нагрузки
 │   └── pipeline/processor.py# Конвейер обработки данных
 └── tests/                   # Модульные тесты (pytest)
+    ├── __init__.py
+    ├── test_analyzers.py
+    ├── test_decorators.py
+    ├── test_factories.py
+    └── test_pipeline.py
 ```
 
 ## Тестирование
